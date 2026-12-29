@@ -266,7 +266,7 @@ jobs:
           done
 
       - name: Integration Test Report
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v3
         if: success() || failure()                         # Only upload the *last* report
         with:
           name: "IT Report - ${{ inputs.config_to_run }}"      # Name of the check run which will be created
