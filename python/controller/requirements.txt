@@ -21,7 +21,7 @@ mdurl==0.1.2
 orjson==3.13.0
 packaging==25.0
 pathspec==1.1.1
-pycparser==2.23
+pycparser==3.12
 pydantic==2.14.4
 pydantic_core==2.50.5
 python-dateutil==2.9.0.post0
