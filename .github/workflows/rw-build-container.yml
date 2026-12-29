@@ -123,7 +123,7 @@ jobs:
           echo "tag=cache-$tag" >> "$GITHUB_OUTPUT"
 
       - name: Docker Build Push Action
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           push: ${{ inputs.push }}
