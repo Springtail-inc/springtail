@@ -1,6 +1,6 @@
 # An image that contains has Gcc 13 + CMake 3.29.2 preinstalled to serve as the base of the builders.
 # Using Ubuntu 22.04 LTS distro. This image should stay relatively stable.
-FROM ubuntu:22.04
+FROM ubuntu:26.04
 
 RUN apt-get update && apt-get install -y \
     lsb-release wget software-properties-common gnupg \
