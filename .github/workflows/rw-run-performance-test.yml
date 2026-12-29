@@ -227,13 +227,13 @@ jobs:
           fi
           echo "*** Finished running performance tests"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: success() || failure()
         with:
           name: 'Performance Test Logs'
           path: ./python/performance/performance-test-*.log
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: success() || failure()
         with:
           name: 'Performance Springtail Logs'

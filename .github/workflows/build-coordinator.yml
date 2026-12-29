@@ -51,7 +51,7 @@ jobs:
           tar -czf stc.tar.gz stc
 
       - name: Upload Coordinator Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: 'Coordinator Package'
           path: stc.tar.gz
