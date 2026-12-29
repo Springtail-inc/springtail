@@ -273,13 +273,13 @@ jobs:
           path: ./integration-test-report.xml
           reporter: java-junit
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: success() || failure()      # Only upload the *last* log file
         with:
           name: "Integration Test Logs - ${{ inputs.config_to_run }}"
           path: ./python/testing/integration-test-*.log
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: success() || failure()      # Only upload the *last* springtail log file
         with:
           name: "Springtail Logs - ${{ inputs.config_to_run }}"
@@ -343,7 +343,7 @@ jobs:
             exit 1
           fi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: ${{ inputs.run_proxy_test && (success() || failure()) }}
         with:
           name: "Proxy Test Logs - ${{ inputs.config_to_run }}"
