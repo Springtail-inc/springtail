@@ -1,4 +1,4 @@
-FROM postgres:16
+FROM postgres:19
 COPY ./ca_certs/server_cert.pem /certs/server.crt
 COPY ./ca_certs/server_key.pem /certs/server.key
 COPY ./ca_certs/ca_cert.pem /certs/root.crt
